@@ -899,5 +899,6 @@
 {"season":2026,"season_type":"regular","week":14,"date":"2026-12-05T17:00:00.000Z","winner":"Wake Forest","winner_pts":34,"loser":"Miami","loser_pts":31,"location":"neutral","notes":"ACC Championship","conference_game":false},
 {"season":2026,"season_type":"regular","week":14,"date":"2026-12-05T21:00:00.000Z","winner":"Georgia","winner_pts":34,"loser":"Texas","loser_pts":17,"location":"neutral","notes":"SEC Championship","conference_game":false},
 {"season":2026,"season_type":"regular","week":14,"date":"2026-12-06T01:00:00.000Z","winner":"Indiana","winner_pts":31,"loser":"UCLA","loser_pts":21,"location":"neutral","notes":"Big Ten Championship","conference_game":false},
-{"season":2026,"season_type":"regular","week":14,"date":"2026-12-06T01:00:00.000Z","winner":"UTSA","winner_pts":39,"loser":"North Texas","loser_pts":38,"location":"home","notes":"American Championship","conference_game":false}
+{"season":2026,"season_type":"regular","week":14,"date":"2026-12-06T01:00:00.000Z","winner":"UTSA","winner_pts":39,"loser":"North Texas","loser_pts":38,"location":"home","notes":"American Championship","conference_game":false},
+{"season":2026,"season_type":"regular","week":15,"date":"2026-12-12T20:00:00.000Z","winner":"Army","winner_pts":27,"loser":"Navy","loser_pts":24,"location":"neutral","notes":"","conference_game":true}
 ]
