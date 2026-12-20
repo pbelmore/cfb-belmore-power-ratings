@@ -21,6 +21,8 @@ on:
     # until Tuesday); Tuesday proceeds regardless, so a cancelled game can't
     # hold it up forever. All three skip if no game has finished since the
     # last snapshot, so each week gets exactly one update and Slack post.
+    # During bowl season the site still updates weekly, but Slack stays
+    # quiet until the national championship is in ("End of Bowl Season").
     #
     # CFP ranks -- Wednesday mornings, Nov-Dec: the committee's ranking airs
     # Tuesday night, after the weekly run is already out, so this adds it

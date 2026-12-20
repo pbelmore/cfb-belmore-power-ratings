@@ -1224,8 +1224,13 @@ def main():
     # step after the data commit is pushed, so a Slack failure can't block
     # the site's data update, and a push that fails can't leave a Slack
     # post behind for the backup cron run to repeat.
-    if args.slack_message_out and args.year >= TWELVE_TEAM_ERA_START and not replaced_as_of:
-        week_label = season_week_label(current_week, stage, conf_champions, game_rows)
+    week_label = season_week_label(current_week, stage, conf_champions, game_rows)
+    if week_label == "Bowl Season":
+        # Mid-bowl-season runs still update the site, but post nothing:
+        # Slack goes quiet from the "End of Regular Season" post until the
+        # national championship is in ("End of Bowl Season").
+        print("Bowl season isn't over -- updating the site, but no Slack post.")
+    elif args.slack_message_out and args.year >= TWELVE_TEAM_ERA_START and not replaced_as_of:
         slack_text = format_slack_blurb(
             results, scores, args.year, week_label, teams, conf_leaders=conf_leaders, link=SITE_URL,
         )
