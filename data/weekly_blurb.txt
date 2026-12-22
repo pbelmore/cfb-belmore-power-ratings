@@ -1,4 +1,4 @@
-CFB Power Ratings -- 2026 as of 2026-12-21
+CFB Power Ratings -- 2026 as of 2026-12-22
 1. Utah (13-0)
 2. Miami (12-2)
 3. Georgia (12-1)
@@ -6,8 +6,8 @@ CFB Power Ratings -- 2026 as of 2026-12-21
 5. Wake Forest (12-1)
 6. Texas (11-3)
 7. BYU (11-2)
-8. Iowa (11-2)
-9. UTSA (11-2)
+8. UTSA (11-2)
+9. Iowa (11-2)
 10. New Mexico (11-2)
 11. USC (9-3)
 13. Indiana (11-3)

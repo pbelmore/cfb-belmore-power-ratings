@@ -910,5 +910,6 @@
 {"season":2026,"season_type":"postseason","week":1,"date":"2026-12-19T17:00:00.000Z","winner":"Iowa","winner_pts":25,"loser":"Tennessee","loser_pts":24,"location":"away","notes":"College Football Playoff First Round Game","conference_game":false},
 {"season":2026,"season_type":"postseason","week":1,"date":"2026-12-19T20:30:00.000Z","winner":"Texas","winner_pts":44,"loser":"Boise State","loser_pts":18,"location":"home","notes":"College Football Playoff First Round Game","conference_game":false},
 {"season":2026,"season_type":"postseason","week":1,"date":"2026-12-20T00:30:00.000Z","winner":"Miami","winner_pts":35,"loser":"Texas Tech","loser_pts":33,"location":"home","notes":"College Football Playoff First Round Game","conference_game":false},
-{"season":2026,"season_type":"postseason","week":1,"date":"2026-12-21T16:00:00.000Z","winner":"App State","winner_pts":45,"loser":"Middle Tennessee","loser_pts":10,"location":"neutral","notes":"Myrtle Beach Bowl","conference_game":false}
+{"season":2026,"season_type":"postseason","week":1,"date":"2026-12-21T16:00:00.000Z","winner":"App State","winner_pts":45,"loser":"Middle Tennessee","loser_pts":10,"location":"neutral","notes":"Myrtle Beach Bowl","conference_game":false},
+{"season":2026,"season_type":"postseason","week":1,"date":"2026-12-21T19:30:00.000Z","winner":"Texas State","winner_pts":65,"loser":"Western Michigan","loser_pts":17,"location":"neutral","notes":"Famous Idaho Potato Bowl","conference_game":false}
 ]
