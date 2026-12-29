@@ -20934,5 +20934,6 @@
 {"season":2026,"season_type":"postseason","week":1,"date":"2026-12-26T20:30:00.000Z","winner":"Illinois","winner_pts":35,"loser":"North Carolina","loser_pts":14,"location":"neutral","notes":"Duke's Mayo Bowl","conference_game":false},
 {"season":2026,"season_type":"postseason","week":1,"date":"2026-12-26T22:30:00.000Z","winner":"Marshall","winner_pts":41,"loser":"Central Michigan","loser_pts":24,"location":"neutral","notes":"68 Ventures Bowl","conference_game":false},
 {"season":2026,"season_type":"postseason","week":1,"date":"2026-12-27T00:30:00.000Z","winner":"UCF","winner_pts":24,"loser":"Minnesota","loser_pts":3,"location":"neutral","notes":"Cactus Bowl","conference_game":false},
-{"season":2026,"season_type":"postseason","week":1,"date":"2026-12-28T19:00:00.000Z","winner":"Army","winner_pts":34,"loser":"Virginia Tech","loser_pts":18,"location":"neutral","notes":"Freedom Mortgage Military Bowl","conference_game":false}
+{"season":2026,"season_type":"postseason","week":1,"date":"2026-12-28T19:00:00.000Z","winner":"Army","winner_pts":34,"loser":"Virginia Tech","loser_pts":18,"location":"neutral","notes":"Freedom Mortgage Military Bowl","conference_game":false},
+{"season":2026,"season_type":"postseason","week":1,"date":"2026-12-28T22:00:00.000Z","winner":"Arizona","winner_pts":24,"loser":"Duke","loser_pts":14,"location":"neutral","notes":"The Onion Holiday Bowl","conference_game":false}
 ]
